@@ -113,7 +113,7 @@ const App = () => {
             <Card company={job.companyName} brandLogo={job.brandLogo} date={job.datePosted} location={job.location} tag1={job.tag1} tag2={job.tag2} pay={job.payPerHourUSD} post={job.post}/>
           </div>
         })}
-      </div>
+      </div> 
     </>
   )
 }
